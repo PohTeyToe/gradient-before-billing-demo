@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.vercel/
+.env*
+BRIEF.md
+REVIEW.md
+review/
+screenshots/
+*.png
+*.log
+PRODUCT.md
