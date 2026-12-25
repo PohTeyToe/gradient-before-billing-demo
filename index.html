@@ -543,6 +543,8 @@ function read(text) {
   const rows = new Map();
   let i = 0, header, record = 0;
   while (i < src.length) {
+    // Blank lines after the last data row are not records.
+    if(rows.size && !/[^\n]/.test(src.slice(i))) break;
     const row = [];
     const fail = msg => {throw Error('Record ' + record + ' — ' + msg)};
     record++;
